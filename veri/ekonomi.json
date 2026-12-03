@@ -1,31 +1,31 @@
 {
   "v": 1,
-  "updated": "2026-12-02T04:50:49.443Z",
+  "updated": "2026-12-03T09:18:28.166Z",
   "source": "TCMB EVDS",
   "items": [
     {
       "id": "tufe_yillik",
       "label": "TÜFE (yıllık)",
-      "value": 29.77,
+      "value": 30.08,
       "unit": "%",
-      "period": "2026-10",
-      "change": 0.04,
+      "period": "2026-11",
+      "change": 0.31,
       "group": "inflation"
     },
     {
       "id": "tufe_aylik",
       "label": "TÜFE (aylık)",
-      "value": 2.58,
+      "value": 1.11,
       "unit": "%",
-      "period": "2026-10",
+      "period": "2026-11",
       "group": "inflation"
     },
     {
       "id": "kira_siniri",
       "label": "Kira artış sınırı",
-      "value": 31.23,
+      "value": 31.13,
       "unit": "%",
-      "period": "2026-10",
+      "period": "2026-11",
       "group": "inflation"
     },
     {
