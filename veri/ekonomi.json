@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-03T09:18:28.166Z",
+  "updated": "2026-12-04T16:15:04.085Z",
   "source": "TCMB EVDS",
   "items": [
     {
@@ -31,37 +31,37 @@
     {
       "id": "ufe_yillik",
       "label": "Yİ-ÜFE (yıllık)",
-      "value": 27.41,
+      "value": 28,
       "unit": "%",
-      "period": "2026-10",
-      "change": 0.03,
+      "period": "2026-11",
+      "change": 0.59,
       "group": "inflation"
     },
     {
       "id": "ihtiyac",
       "label": "İhtiyaç kredisi",
-      "value": 59.26,
+      "value": 59.42,
       "unit": "%",
-      "period": "2026-11-20",
-      "change": -0.75,
+      "period": "2026-11-27",
+      "change": 0.16,
       "group": "rates"
     },
     {
       "id": "tasit",
       "label": "Taşıt kredisi",
-      "value": 42.03,
+      "value": 42.92,
       "unit": "%",
-      "period": "2026-11-20",
-      "change": 0.26,
+      "period": "2026-11-27",
+      "change": 0.89,
       "group": "rates"
     },
     {
       "id": "konut",
       "label": "Konut kredisi",
-      "value": 41.4,
+      "value": 41.15,
       "unit": "%",
-      "period": "2026-11-20",
-      "change": 0.05,
+      "period": "2026-11-27",
+      "change": -0.25,
       "group": "rates"
     }
   ]
