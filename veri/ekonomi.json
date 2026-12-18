@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-17T14:31:34.902Z",
+  "updated": "2026-12-18T14:12:50.596Z",
   "source": "TCMB EVDS",
   "items": [
     {
@@ -26,15 +26,6 @@
       "value": 31.13,
       "unit": "%",
       "period": "2026-11",
-      "group": "inflation"
-    },
-    {
-      "id": "ufe_yillik",
-      "label": "Yİ-ÜFE (yıllık)",
-      "value": 28,
-      "unit": "%",
-      "period": "2026-11",
-      "change": 0.59,
       "group": "inflation"
     },
     {
