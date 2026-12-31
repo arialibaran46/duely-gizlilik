@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-30T15:31:33.461Z",
+  "updated": "2026-12-31T15:36:03.454Z",
   "source": "TCMB EVDS",
   "items": [
     {
@@ -31,28 +31,28 @@
     {
       "id": "ihtiyac",
       "label": "İhtiyaç kredisi",
-      "value": 60.06,
+      "value": 56.95,
       "unit": "%",
-      "period": "2026-12-18",
-      "change": -0.98,
+      "period": "2026-12-25",
+      "change": -3.11,
       "group": "rates"
     },
     {
       "id": "tasit",
       "label": "Taşıt kredisi",
-      "value": 44.79,
+      "value": 45.61,
       "unit": "%",
-      "period": "2026-12-18",
-      "change": -0.63,
+      "period": "2026-12-25",
+      "change": 0.82,
       "group": "rates"
     },
     {
       "id": "konut",
       "label": "Konut kredisi",
-      "value": 41.44,
+      "value": 41.6,
       "unit": "%",
-      "period": "2026-12-18",
-      "change": 0.1,
+      "period": "2026-12-25",
+      "change": 0.16,
       "group": "rates"
     }
   ]
